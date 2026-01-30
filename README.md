@@ -14,6 +14,7 @@ This project currently represents the **front-end foundation** of a larger visio
 - 🧭 Well-structured destination sections
 - 🚀 Hero section with call-to-action
 - ⚡ Lightweight and fast (no frameworks)
+- https://ayushiidhiman.github.io/Responsive-Website-/ liveDemo
 
 ---
 
